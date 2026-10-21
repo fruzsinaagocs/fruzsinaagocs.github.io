@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-10-08'
+  last_updated: '2026-10-21'
 papers:
   JBg1Oj0AAAAJ:0EnyYjriUFMC:
     citations: 3
@@ -50,7 +50,7 @@ papers:
     title: 'Primordial evolution of cosmological perturbations: Theory and computation'
     year: '2022'
   JBg1Oj0AAAAJ:hqOjcs7Dif8C:
-    citations: 215
+    citations: 230
     title: 'The well: a large-scale collection of diverse physics simulations for machine learning'
     year: '2024'
   JBg1Oj0AAAAJ:qjMakFHDy7sC:
